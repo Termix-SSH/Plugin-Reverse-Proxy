@@ -169,6 +169,7 @@ return h("input",{class:"input",id:id,type:type,value:value,placeholder:placehol
 }
 function userField(id){
 var input=plainInput(id,"text",state.username,function(e){state.username=e.target.value;},"username","username");
+input.setAttribute("autocapitalize","none");
 input.classList.add("lead");
 return field(t("username"),id,h("div",{class:"wrap"},[h("span",{class:"lead-icon"},[icon("user")]),input]));
 }

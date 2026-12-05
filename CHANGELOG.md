@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.2
+
+### Fixed
+
+- Phone keyboards no longer start the username on the route sign in page with a capital letter
+
 ## 1.2.1
 
 ### Changed
