@@ -53,7 +53,7 @@
   },
   "dependencies": {
     "acme-client": "^5.4.0",
-    "lucide-react": "^1.94.0",
+    "lucide-react": "^1.96.0",
     "selfsigned": "^5.5.0"
   },
   "overrides": {
